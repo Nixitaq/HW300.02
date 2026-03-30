@@ -1,23 +1,29 @@
-import logo from './logo.svg';
 import './App.css';
+import { UserForm } from './Components/TaksValid1';
+import { NameForm } from './Components/Task1';
+import { EssayForm } from './Components/Task2';
+import { FlavorForm } from './Components/Task3';
+import { FileInput } from './Components/Task4Ref';
+import { CustomTextInput } from './Components/Task5Ref2';
+import { CustomTextInput2 } from './Components/Task6Ref3';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+
+    {/* <NameForm/> */}
+    {/* <EssayForm/> */}
+
+    {/* <FlavorForm/> */}
+    <UserForm />
+
+    {/* <FileInput/> */}
+    {/* <CustomTextInput/> */}
+    {/* <CustomTextInput2/> */}
+
+
+      
+
     </div>
   );
 }
